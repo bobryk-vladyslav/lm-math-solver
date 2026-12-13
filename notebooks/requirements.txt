@@ -1,0 +1,25 @@
+# preinstalled on Kaggle
+torch==2.11.0
+numpy
+pandas
+scikit-learn
+matplotlib
+
+unsloth==2026.12.5
+unsloth_zoo
+transformers==4.57.6
+trl==0.22.2
+peft==0.21.2
+bitsandbytes==0.50.2
+accelerate
+torchao>=0.16.0
+cut_cross_entropy
+datasets==4.3.0
+sentencepiece
+protobuf
+structlog
+tyro
+msgspec
+
+huggingface_hub>=0.34.0,<1.0
+hf_transfer
